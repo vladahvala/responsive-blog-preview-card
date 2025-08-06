@@ -1,0 +1,107 @@
+
+@font-face {
+    font-family: 'Figtree';
+    src: url('./fonts/Figtree-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900; /* бо variable font */
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Figtree';
+    src: url('./fonts/Figtree-Italic-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: italic;
+  }
+
+  body{
+    background-color: #f3d34c;
+    font-family: 'Figtree', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    padding: 1rem;
+  }
+
+  h3, p, span {
+    margin: 0;
+    font-style: normal;
+  }
+
+  h3{
+    font-weight: 900;
+  }
+
+  p{
+    align-self: center;
+    justify-self: center;
+  }
+
+  .card {
+    max-width: 18.75rem;
+    width: 90%;
+    background-color: white;
+    border-radius: 1rem;
+    border: 1px solid black;
+    padding: 1.5rem;
+    box-shadow: 8px 8px 0 black;
+  }
+
+  .image-container{
+    height: 11rem;
+    width: 98%;
+    align-self: center;
+    justify-self: center;
+    padding-bottom: 1rem;
+  }
+
+  .card-image{
+    height: 100%;
+    width: 100%;
+    border-radius: 1rem;
+  }
+  
+  .card-content{
+    display: flex;
+    flex-direction: column;
+    row-gap: 1.1rem;
+  }
+
+  .date{
+    font-size: 13px;
+    font-weight: 400;
+  }
+
+  .tag{
+    align-self: flex-start;
+    background-color: #f3d34c;
+    color: black;
+    font-size: 11px;
+    font-weight: 900;
+    padding: 4px 10px;
+    border-radius: 0.25rem;
+  }
+
+  .description{
+    color: #838383;
+    font-size: 14px;
+  }
+
+  .author{
+    display: flex;
+    align-items: center;
+  }
+
+  .author-image {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%; 
+    margin-right: 0.75rem; 
+  }
+
+  .author-name{
+    font-weight: bold;
+    font-size: 14px;
+  }
